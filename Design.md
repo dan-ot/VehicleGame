@@ -446,8 +446,30 @@ Saved Careers should present you all the Careers you have in progress (however t
 Career does. You can see the file size used per game and inspect the state of the saved game to help decide whether to play or keep it.
 
 #### Mission
+The Mission screen lets you see the details of your next Mission - and if your Career type allows for it, to change some parameters to get the kind of mission you'd most like to play next. Since mission content is one of the least-developed portions of design at the moment,
+I expect this screen to change the most through playtesting. I imagine a series of selectors - some dependent on each other, some grouped together for theme (but with otherwise independent values). There's a good chance this expands into a series of related menus if mission
+definition gets complicated enough.
+
+There's also a strong possibility this screen is unique per Career type; Story missions have little variance, mostly picking the next one or reading the text (or watching the video) to understand the narrative context. Play missions would have the most flexibility (as is
+presented by their name). For all mission types, there should be a 'common options' or 'easy out' way to quickly randomize or choose a simple difficulty and get to the next phase; just because we offer deep mission customization doesn't mean that players want to engage
+with it all the time.
+
+From a technical angle, at the end of the Mission screen we'll have all the info we need to actually generate the map and load assets; however, given the player can go back from the Garage and change Mission parameters, maybe it's best to follow the classic model and wait
+for all selections to be confirmed.
 
 #### Garage
+The Garage is where the player interacts with their current set of vehicles and resources. The inventory is divided into two main areas - those vehicles which are available for repair and alteration in the Lab, and those vehicles loaded up for use on the next Mission.
+Multi-phase missions might lock out the available side, leaving you only with Loaded vehicles (but potentially some kind of repair budget). Each side is a separate screen; you start on the Loaded side (most likely with no vehicles Loaded). Any Loaded vehicles are lined up
+with some simple stats and iconography to give you an overview of the capability you have so far (something like damage types and ranges, special equipment kits, salvage capability, etc). There is a 'focus' you can put on each individual vehicle - a focused vechicle gets a
+specific stat block (paper doll, weapon loadouts, special equipment, armor layers, all offered in the same way in the in-game HUD would present). The vehicle can be dropped or replaced. If the Mission parameters allow you to select more vehicles, there is an empty slot
+on the end of the row; selecting it moves you over to the Available mode. There is not another way to get to Available - meaning, while this particular Career is in a state with unchangeable Loaded vechilces, you also cannot queue up changes to Available; this is meant to
+support a narrative of limited resourcing for those missions that require it. Finally, if the Loadout meets mission requirements (focus here is on special equipment, not recommended resourcing), you can Launch.
+
+The Available side is going to be more crowded; again, a selector allows you to focus on one vehicle at a time. If room exists, or the Mission allows it, you can move an Available vehicle to the Loaded area. You can queue up repairs or modifications by moving the vehicle to
+the Garage lab; or you can move the vehicle to the Marketplace (if the current game-world state has a Marketplace available). While selected, a vehicle presents its basic stats and current setup (also repair needs). There isn't an intent to restrict the garage size like
+there is with MechWarrior, so with playtesting we may find filter, sort, and even search to be very useful here.
+
+Both sides of the Garage mode should present the pertinent Mission details - resource limits, rewards, environment or known challenge details, special equipment requirements, and so on.
 
 #### Garage Lab
 
