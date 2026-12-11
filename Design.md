@@ -467,14 +467,31 @@ support a narrative of limited resourcing for those missions that require it. Fi
 
 The Available side is going to be more crowded; again, a selector allows you to focus on one vehicle at a time. If room exists, or the Mission allows it, you can move an Available vehicle to the Loaded area. You can queue up repairs or modifications by moving the vehicle to
 the Garage lab; or you can move the vehicle to the Marketplace (if the current game-world state has a Marketplace available). While selected, a vehicle presents its basic stats and current setup (also repair needs). There isn't an intent to restrict the garage size like
-there is with MechWarrior, so with playtesting we may find filter, sort, and even search to be very useful here.
+there is with MechWarrior, so with playtesting we may find filter, sort, and even search to be very useful here. The Available side of the Garage should also inventory spare parts (chassis parts, equipment, and currency-style parts). Additionally, any chassis complete
+enough to hold the bare requirements of equipment is available to load up as a new vehicle.
 
 Both sides of the Garage mode should present the pertinent Mission details - resource limits, rewards, environment or known challenge details, special equipment requirements, and so on.
 
 #### Garage Lab
+A vehicle moved to the Lab is broken down to its constituent parts - only one vehicle can be in the Lab at a time. The player can either 'strip' the vehicle, leaving it completely in parts mode and unable to run as a Loaded vehicle. As a reminder, a chassis is an integral
+unit - we're not yet supporting things like 'swap these legs for wheels,' so the Garage Lab isn't freeform development. In addition to the normal stats - ranges, impact/damage types, weapon loadout, armor layers - the Lab should feature Balance readouts at various speeds,
+and the effects of choices like engine type, fuel usage, traction and movement modes, and the like. Additionally, there should be a 'cool camera shots' mode, along with cosmetic customization (choose a paint job for v1).
+
+The Garage Lab lets you apply any equipment not currently loaded onto a Garage vehicle (everything from the parts pile in Garage's Available side) to the currently-selected chassis. The list is filtered to parts and equipment that fit the currently-selected chassis.
+Additionally, parts can be applied to repairs. For the first version, having another place to repair damaged equipment is too complex - for the moment, we'll roll with the chassis part being damaged to the point equipment doesn't work means you have to repair before you
+can retrieve the equipment. Destroyed parts are physically shed on the battlefield, and can be retrieved through normal salvage operations.
 
 #### Market
+The Market is a narrative-dependent addition to the Garage. If the current mission supports it (most do), the Market lets you offload unneeded equipment for cash (or expendable resources, like ammo and fuel) as well as replenish supplies and pick up new equipment. The 
+availability of any given part or equipment, as well as which supplies can be offloaded, depends on the current game world state; the Market represents a place in the world with local supplies and conditions. This includes the current state of mission success (expanded
+Market resources are a form of reward for successful missions and arcs).
+
+The Market also reacts to supply and demand; equipment or resources change price depending on if the player purchases them or offloads them at this specific Market. 
 
 ### Vehicle Lab
 
 ### Settings
+
+## Game Systems
+The other sections looked at the direct player experience; this one looks at the underlying game systems, which appear and interact across that experience, to enable enough of a narrative suggestion that a player can put together a narrative from what they see. The
+choices made to produce the above requirements were based on these subsystems and principles; if those choices don't support or enhance these systems, they should be rethought.
