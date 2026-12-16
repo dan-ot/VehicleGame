@@ -489,9 +489,42 @@ Market resources are a form of reward for successful missions and arcs).
 The Market also reacts to supply and demand; equipment or resources change price depending on if the player purchases them or offloads them at this specific Market. 
 
 ### Vehicle Lab
+The Vehicle Lab exists independently of the menu flow for Careers (though it does rely on Career/account data). In this lab, you are not resource-constrained; even for the first version, I think I'd like to attempt a restraint of 'only things you've encountered' or
+some other method of unlocking content. Encountered here means 'detected by sensors' or otherwise 'present in a mission that was attempted.' Like the Garage Lab, the point is to build out vehicles; the interface is more exploratory but the information is pretty similar.
+
+If the Vehicle Lab is encountered as part of the Play Career, it will display Mission details along the top and feed built vehicles to the Loaded side; otherwise (I'm imagining here a main menu item), that space is empty. Maybe in a future version, the output (instead
+of moving experiments to the 'Loaded' area) is to put them in a Template or Goal area; then Mission play will highlight opportunities to collect any missing materials, and the Garage Lab would support an 'apply template' command to bring an existing vehicle as close
+to the given template as possible.
 
 ### Settings
+The ubiquitous Settings screen! We'll have to see how development goes - I think an account management and control setup are the main things, outside of the standard video and audio adjustments. Most difficulty settings are part of Mission or Career setup. As we develop
+graphics, network, sound, and other engine subsystems, we should ensure we can operate them via this screen.
 
 ## Game Systems
 The other sections looked at the direct player experience; this one looks at the underlying game systems, which appear and interact across that experience, to enable enough of a narrative suggestion that a player can put together a narrative from what they see. The
 choices made to produce the above requirements were based on these subsystems and principles; if those choices don't support or enhance these systems, they should be rethought.
+
+### Player Choices
+Player choices - equipment, resources, mission parameters - should impact Mission play. They should have a few distinct options in most cases, and be fairly aware of what each option will mean to the next phase of play. Within story arcs or combat theaters (depending on
+the type of Career you're playing), the choices and results from one mission should flow to the next - this allows (or helps create) a narrative for that arc or theater. If a player doesn't like the results of their choices, they should feel a reset of some sort by
+switching story arcs or theaters.
+
+Time should not be a direct resource - specifically, there's a point in MechWarrior where everything is now about Clan mechs. If a player finds a 'happy place' in terms of difficulty and ability, they should be allowed to stay there as long as they want, with some
+doors still open to try something else or vary it up for a while.
+
+### Skill and Resources
+Player skill allows for completion of missions; low player skill drains resources in the process (especially through a repair/recovery and then retry), high player skill allows for a lot of efficiency. For a standard or story Career, the main way to 'lose' the game and
+force a restart is a lack of resources. Partial mission completion before having a recover/retreat, or only completing secondary objectives, should still represent some kind of progress or at least change; mission retries should not feel like 'maybe this time I'll luck
+my way through it'. Each try should have a slightly different resourcing or availability, so at least it feels like there's a reason it might be different this time, rather than just 'get gud' and beat your head on the wall.
+
+### Environment is Critical
+Not just the 'biome' of the map, which might do things like increase damage for laser weapons or interfere with sensors, but each individual piece of the map should be worth paying attention to. Do you travel on the road, risking an ambush but ensuring sure footing?
+Do you take the short path through gas clouds and risk an explosion? How can you alter the environment for your benefit - make easy ground rough, collapse things to trap or slow enemies, create hazards? The player should be thinking about the whole situation - enemy
+placement, movement directions, local objects, best paths - not only focus on enemies and cover.
+
+Each 'biome' should also offer a variety of unique situations, hazards, and possibilities. It needs to go beyond a mild systemic modifier and different models for what you're moving behind. You should be setting up your ambush by forcing enemies to move through water,
+cutting down the trees they're using for cover, taking the detour through the civilian habitations to minimize their willingness to open fire, and the like.
+
+### More than Numbers
+The player shouldn't feel like the overall game is a quest for bigger numbers. Rewards shouldn't scale with vehicle size, and there should be definite reasons to pick smaller vehicles (beyond "keep one around for stealth missions"). This is partially what the Balance
+system is for; and also, missions with timers (like a chase, an escape, or a rescue within a time window). The answer to a problem shouldn't be "I need bigger armor numbers" or "I need the biggest gun," but "what does this situation call for?"
