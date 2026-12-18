@@ -528,3 +528,8 @@ cutting down the trees they're using for cover, taking the detour through the ci
 ### More than Numbers
 The player shouldn't feel like the overall game is a quest for bigger numbers. Rewards shouldn't scale with vehicle size, and there should be definite reasons to pick smaller vehicles (beyond "keep one around for stealth missions"). This is partially what the Balance
 system is for; and also, missions with timers (like a chase, an escape, or a rescue within a time window). The answer to a problem shouldn't be "I need bigger armor numbers" or "I need the biggest gun," but "what does this situation call for?"
+
+### Things Change
+A Mission definition is a promise about what the player will encounter and what they'll need to overcome it. However, the Mission area should include other encounters and tidbits that might be unexpected, or opportunities to balance risks against rewards. You should be
+able to extract unexpected fun from any given mission if you're willing to poke around a bit; you should feel justified including equipment or a vehicle that isn't perfectly tuned to the mission description or biome, on the off chance you encounter something a little
+outside the box. It should be rare, but advanced players (maybe by mission completion? By playtime? By collected vehicles?) could also encounter a mission that itself goes sideways and becomes something else - a recon that turns into a chase, for example.
